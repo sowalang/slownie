@@ -1,6 +1,6 @@
 # slownie
 
-Biblioteka w języku [Sowa](https://github.com/marcin/sowa): zapisuje liczby i kwoty słownie po polsku, np. na fakturze.
+Biblioteka w języku [Sowa](https://github.com/sowalang/sowa): zapisuje liczby i kwoty słownie po polsku, np. na fakturze.
 
 ```sh
 sowa add https://github.com/sowalang/slownie
@@ -18,7 +18,7 @@ Wszystko, co biblioteka udostępnia, stoi w [src/slownie.sowa](src/slownie.sowa)
 - Waluty: złoty, euro i dolar. `currency` zamienia kod, np. `"EUR"`, na walutę.
 - Biblioteka ma same czyste funkcje. Nie czyta plików i nie łączy się z siecią.
 
-Całą bibliotekę w użyciu pokazuje program [amount](https://github.com/marcin/sowa/tree/main/examples/amount).
+Całą bibliotekę w użyciu pokazuje program [amount](https://github.com/sowalang/sowa/tree/main/examples/amount).
 
 ## Zmiany w bibliotece
 
