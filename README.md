@@ -2,6 +2,8 @@
 
 Biblioteka w języku [Sowa](https://github.com/sowalang/sowa): zapisuje liczby i kwoty słownie po polsku, np. na fakturze.
 
+**Wersje 0.x są próbne.** Funkcje i typy mogą się zmienić w każdej wersji.
+
 ```sh
 sowa add https://github.com/sowalang/slownie
 ```
